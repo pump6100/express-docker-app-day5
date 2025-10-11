@@ -38,5 +38,15 @@ app.get('/api/users', (_: Request, res: Response) => {
   res.json(users)
 })
 
+// GET /api/products
+app.get('/api/products', (_: Request, res: Response) => {
+  const products = [
+    { id: 1, name: 'Product A', price: 29.99 },
+    { id: 2, name: 'Product B', price: 39.99 },
+    { id: 3, name: 'Product C', price: 49.99 }
+  ]
+  res.json(products)
+})
+
 // Start server
 app.listen(port, () => console.log(`Application is running on port ${port}`))
