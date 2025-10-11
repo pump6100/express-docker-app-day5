@@ -182,7 +182,7 @@ pipeline {
         success {
             echo "Pipeline succeeded!"
         }
-        faillure {
+        failure {
             // ส่งข้อมูลไปยัง n8n webhook เมื่อ pipeline ล้มเหลว
             sendNotificationToN8n('failed', 'Pipeline')
         }
